@@ -2,60 +2,34 @@
 
 **AI Orchestration Specialist · Claude Code Mentor · Vibe Coding Pioneer**
 
-Ex-pro gamer (Dota 2, 10+ years) who discovered AI could turn anyone into a software builder. Never studied programming — built real SaaS products, dev tools, and a mentoring business using Claude Code as my primary development harness. Proving daily that you don't need a CS degree to ship production software.
+Ex-pro gamer (Dota 2, 10+ years) who discovered AI could turn anyone into a software builder. I never studied programming — yet I ship real production software (client apps, SaaS, dev tools) and run a mentoring business, using **Claude Code** as my primary development harness and a **second brain in Obsidian** to orchestrate it all. Proving daily that you don't need a CS degree to ship.
 
-[Portfolio](https://pedropaulo.ai) · [YouTube](https://youtube.com/@pedropauloai)
+**[Portfolio](https://pedropauloai.vercel.app)** · **[YouTube](https://www.youtube.com/@pedropauloai)**
 
-## 🚀 What I Do
+## 🚀 What I do
+- **Dev-as-a-Service** — production apps delivered end-to-end for real clients
+- **AI-powered development** — full-stack apps from scratch, orchestrating Claude Code + AI agents
+- **Claude Code mentoring** — 1:1 sessions teaching non-devs (and their teams) to build with AI
 
-- **AI-Powered Development** → Building full-stack applications from scratch using Claude Code orchestration
-- **Claude Code Mentoring** → 1:1 sessions teaching non-devs to build real software with AI
-- **Dev-as-a-Service** → Delivering production apps for clients using AI-powered development
+## 🏆 Recent client work
+- **DotaFlix** — rebuilt a coaching platform for a 3× champion Dota 2 coach: legacy Laravel/MySQL → **Next.js 16 + Supabase + Mercado Pago**. ~**220 commits + 92 merged PRs in the first 48h**. Client feedback: *"insane, 100× better."*
+- **Butique das Meias** — full e-commerce (store, checkout, order tracking, admin panel, invoicing, WhatsApp bot) for a medical-socks brand — **shipped live in ~2 days** (Next.js + Supabase, auto-deploy on Vercel).
+- **Cross-border mentoring** — clients in Belgium 🇧🇪 and Angola 🇦🇴 building their own products with my guidance (lead dashboards, a ride-hailing fleet app, a Python trading bot).
 
-## 🏆 Key Achievement
+## 💼 My own products
+- **FormulaDota** — community app for the competitive Dota 2 scene (doctrine quiz, 0–30 progression, lobbies, PIX payments). In production. *(Next.js 16, React 19, Supabase, Mercado Pago, Discord bot)*
+- **ViralShop.AI** — SaaS that generates TikTok Shop video content with AI *(Next.js, Supabase, Gemini, Mercado Pago)*
+- **Quanto Sobra** — WhatsApp + PWA personal-finance assistant *(in progress)*
+- **Claude Agent Monitor (CAM)** — Mission Control for Claude Code agents: real-time observability + sprint tracking *(React 19, Express, SQLite)*
 
-Built **ViralShop.AI**, a content generation SaaS for TikTok Shop — entirely with AI:
-- 300+ registered users (organic growth)
-- 30+ paying customers, R$5,000+ revenue
-- 94 frontend components, 56 SQL migrations, v27.0
-- Near-zero operational cost (domain + Claude only)
+## 🧠 How I work — a "second brain"
+Everything runs on a **second brain in Obsidian** wired into Claude Code: a connected knowledge vault — clients, decisions, prompts, playbooks — that the AI reads and updates every session, so context compounds instead of getting lost. It's the engine that lets me ship client apps solo and fast. An AI-readable memory layer is one of the most powerful ideas in AI right now, and it's core to how I operate.
 
-## 💼 Projects
-
-- [**Claude Agent Monitor (CAM)**](https://github.com/pedropauloai/claude-agent-monitor) — Mission Control for Claude Code agents: real-time observability, sprint tracking, 3D agent map (React 19, Express, SQLite, Spline 3D)
-- **ViralShop.AI** — SaaS for TikTok Shop content generation with Gemini AI (Next.js, Supabase, Mercado Pago)
-- **Prism AI** — Desktop content production studio (Tauri + Rust + SvelteKit)
-- **CraftPages** — Multi-tenant SaaS platform (Next.js, Prisma, Supabase)
-- **Blog Jay** — Nutrition guides platform for the Dutch market (Next.js, Supabase, Vercel)
-- [**pedropaulo.ai**](https://pedropaulo.ai) — Living portfolio + mentoring platform (Next.js 15, React 19, Tailwind CSS 4, Three.js)
-
-## 🛠 Tech Stack
-
-![Claude Code](https://img.shields.io/badge/Claude_Code-191919?style=flat&logo=anthropic&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
-![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=flat&logo=svelte&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat&logo=tauri&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=three.js&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+## 🛠 Tech
+`Next.js` · `React` · `TypeScript` · `Tailwind` · `Supabase (Postgres/RLS)` · `Mercado Pago` · `Node` · `Python` · `Laravel` · `Vercel` · `Claude Code` · `Obsidian`
 
 ## 📜 Certifications
-
-**Anthropic** → AI Fluency: Framework & Foundations, Building with the Claude API, Introduction to MCP, Claude Code in Action, Advanced MCP Topics
-
-## 📫 Let's Connect
-
-[![Website](https://img.shields.io/badge/pedropaulo.ai-000?style=for-the-badge&logo=safari&logoColor=white)](https://pedropaulo.ai)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pedropauloai)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@pedropauloai)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/pedropauloai)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedropauloaitech@gmail.com)
+**Anthropic** — AI Fluency: Framework & Foundations · Building with the Claude API · Introduction to MCP · Claude Code in Action · Advanced MCP Topics
 
 ---
-
-🚀 **Building real software with AI — no programming background required**
+🚀 *Building real software with AI — no programming background required.*
